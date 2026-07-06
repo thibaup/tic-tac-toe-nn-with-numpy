@@ -1,15 +1,20 @@
-﻿# Tic-Tac-Toe NN with NumPy
+# Tic-Tac-Toe NN with NumPy
 
-This is a small learning project where I build a simple neural network from scratch with NumPy and train it through Tic-Tac-Toe self-play against a minimax opponent.
+A small learning project that builds a simple neural network from scratch with NumPy and trains it through Tic-Tac-Toe self-play against a minimax opponent.
 
-## Run
+## Requirements
 
-Install NumPy:
+- Python 3.11+
+- NumPy
 
+## Installation
+
+```bash
 pip install numpy
+```
 
-Run the project:
+## Usage
 
+```bash
 python tictactoe.py
-
-Requires Python 3.11+.
+```
